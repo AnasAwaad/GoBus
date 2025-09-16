@@ -1,0 +1,5 @@
+﻿@Presentation_HostAddress = http://localhost:5277
+
+GET {{Presentation_HostAddress}}/api/Buses
+
+###
