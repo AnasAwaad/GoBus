@@ -5,7 +5,7 @@ using System.Text;
 using System.Threading.Tasks;
 
 namespace Domain.Entities;
-public class PublicActivity : BaseEntity
+public class PublicActivity : BaseEntity<int>
 {
     public string Title { get; set; } = string.Empty;
     public string ImageURL { get; set; } = string.Empty;

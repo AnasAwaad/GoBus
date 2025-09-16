@@ -5,7 +5,7 @@ using System.Text;
 using System.Threading.Tasks;
 
 namespace Domain.Entities;
-public class BusCategory : BaseEntity
+public class BusCategory : BaseEntity<int>
 {
     public string Name { get; set; } = string.Empty;
     public string AveragePrice { get; set; } = string.Empty;

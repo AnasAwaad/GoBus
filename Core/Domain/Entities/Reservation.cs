@@ -5,7 +5,7 @@ using System.Text;
 using System.Threading.Tasks;
 
 namespace Domain.Entities;
-public class Reservation : BaseEntity
+public class Reservation : BaseEntity<int>
 {
     public int Quantity { get; set; }
     public decimal Price { get; set; }

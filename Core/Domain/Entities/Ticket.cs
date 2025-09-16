@@ -5,7 +5,7 @@ using System.Text;
 using System.Threading.Tasks;
 
 namespace Domain.Entities;
-public class Ticket : BaseEntity
+public class Ticket : BaseEntity<int>
 {
     public int SeatNumber { get; set; }
     public int ReservationId { get; set; }

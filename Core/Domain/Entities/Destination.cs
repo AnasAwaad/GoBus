@@ -5,7 +5,7 @@ using System.Text;
 using System.Threading.Tasks;
 
 namespace Domain.Entities;
-public class Destination : BaseEntity
+public class Destination : BaseEntity<int>
 {
     public string Name { get; set; } = string.Empty;
     public string ImageURL { get; set; } = string.Empty;

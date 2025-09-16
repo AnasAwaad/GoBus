@@ -5,7 +5,7 @@ using System.Text;
 using System.Threading.Tasks;
 
 namespace Domain.Entities;
-public class Trip : BaseEntity
+public class Trip : BaseEntity<int>
 {
     public int AvailableSeats { get; set; }
     public DateTime DepartureDate { get; set; }

@@ -5,7 +5,7 @@ using System.Text;
 using System.Threading.Tasks;
 
 namespace Domain.Entities;
-public class EndBranch : BaseEntity
+public class EndBranch : BaseEntity<int>
 {
     public string Name { get; set; } = string.Empty;
     public string Address { get; set; } = string.Empty;

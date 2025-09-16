@@ -5,7 +5,7 @@ using System.Text;
 using System.Threading.Tasks;
 
 namespace Domain.Entities;
-public class Bus : BaseEntity
+public class Bus : BaseEntity<int>
 {
     public int Number { get; set; }
     public int Capacity { get; set; }

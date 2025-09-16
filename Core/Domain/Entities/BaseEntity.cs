@@ -5,7 +5,7 @@ using System.Text;
 using System.Threading.Tasks;
 
 namespace Domain.Entities;
-public class BaseEntity
+public class BaseEntity<TKey>
 {
-    public int Id { get; set; }
+    public TKey Id { get; set; }
 }
