@@ -1,6 +1,3 @@
 @GoBus.API_HostAddress = http://localhost:5277
 
-GET {{GoBus.API_HostAddress}}/weatherforecast/
-Accept: application/json
 
-###

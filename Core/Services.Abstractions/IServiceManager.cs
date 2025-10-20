@@ -8,4 +8,6 @@ namespace Services.Abstractions;
 public interface IServiceManager
 {
     public IBusService BusService { get; }
+    public IAuthService AuthService { get; }
+
 }

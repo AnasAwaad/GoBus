@@ -18,5 +18,10 @@ public class ApplicationUserConfigurations : IEntityTypeConfiguration<Applicatio
 
         builder.Property(x => x.Blocked)
            .IsRequired();
+
+        builder.OwnsMany(x=>x.RefreshTokens)
+            .ToTable("RefreshTokens")
+            .WithOwner()
+            .HasForeignKey("UserId");
     }
 }
